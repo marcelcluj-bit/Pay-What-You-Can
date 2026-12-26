@@ -13,3 +13,9 @@ Pay-What-You-Can/
 ├── README.md
 ├── LICENSE
 └── Pay-What-You-Can.py
+
+python3 Pay-What-You-Can.py
+
+
+python3 Pay-What-You-Can.py
+
